@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentloom"
+version = "0.1.0"
+description = "A small, inspectable, general-purpose local agent harness with a real tool loop."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AgentLoom contributors" }]
+keywords = ["agent", "agent-harness", "llm", "tools", "openai-compatible", "local-first"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.scripts]
+agentloom = "agentloom.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agentloom*"]
+
+[tool.setuptools.package-data]
+agentloom = ["py.typed"]

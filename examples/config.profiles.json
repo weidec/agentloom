@@ -1,0 +1,26 @@
+{
+  "permission_mode": "safe",
+  "max_steps": 20,
+  "profiles": {
+    "openai": {
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-4o-mini",
+      "api_key_env": "OPENAI_API_KEY"
+    },
+    "deepseek": {
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-chat",
+      "api_key_env": "DEEPSEEK_API_KEY"
+    },
+    "ollama": {
+      "base_url": "http://127.0.0.1:11434/v1",
+      "model": "qwen2.5-coder:7b",
+      "api_key_env": ""
+    },
+    "deepseek-write": {
+      "extends": "deepseek",
+      "permission_mode": "auto",
+      "max_steps": 30
+    }
+  }
+}
